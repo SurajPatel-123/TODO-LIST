@@ -1,0 +1,194 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.header{
+height: 400px;
+    width: 500px;
+   margin-top: 100px;
+    margin-left: 440px;
+    background-color: white;
+    border: 2px solid rgb(184, 179, 179);
+    border-radius: 15px;
+}
+h1{
+    margin-left: 170px;
+    margin-top: 10px;
+}
+.line1 {
+  width: 460px;
+  margin-left: 22px;
+  height: 1px;
+  background: rgb(184, 179, 179);
+  margin-top: 6px;
+}
+.first{
+    height: 28px;
+    margin-top: 10px;
+    width: 300px;
+    text-align: center;
+    background-color: whitesmoke;
+margin-left: 40px;
+border-radius: 5px;
+font-size: 18px;
+border-color: rgb(184, 179, 179);
+}
+.add{
+    height: 28px;
+    width: 120px;
+    background-color: rgb(0, 110, 255);
+font-size: 18px;
+    color: white;
+}
+.line2{
+     width: 460px;
+  margin-left: 22px;
+  height: 1px;
+  background: rgb(184, 179, 179);
+  margin-top: 6px;
+}
+ol{
+    height: 287px;
+    width: 496px;
+    margin-top: 10px;
+}
+li{
+border: 2px solid grey;
+
+line-height: 2.6;
+line-gap-override: 10;
+    margin-left: 20px;
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+/* Main Box */
+.header {
+  height: 400px;
+  width: 500px;
+  margin: 100px auto;
+  background-color: white;
+  border: 2px solid rgb(184, 179, 179);
+  border-radius: 15px;
+  padding: 15px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+/* Thin Line */
+.line {
+  width: 100%;
+  height: 1px;
+  background: rgb(184, 179, 179);
+  margin: 8px 0;
+}
+
+/* Input Area */
+.input-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+input {
+  height: 30px;
+  width: 300px;
+  text-align: center;
+  background-color: whitesmoke;
+  border-radius: 5px;
+  font-size: 16px;
+  border: 1px solid rgb(184, 179, 179);
+}
+
+.add-btn {
+  height: 30px;
+  width: 120px;
+  background-color: rgb(0, 110, 255);
+  font-size: 16px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(0, 90, 210);
+}
+
+/* List */
+ol {
+  margin-top: 10px;
+  padding-left: 25px;
+  height: 260px;
+  overflow-y: auto;
+}
+
+/* List Item */
+li {
+  list-style-position: inside;   /* 1 2 3 box ke andar */
+  border: 2px solid grey;
+  padding: 6px 10px;
+  width: 450px;
+  margin-left: -15px;
+  margin-bottom: 10px;     
+  font-size: 18px;      /* LI ke beech gap */
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+}
+
+/* Delete Button */
+.delete {
+  width: 70px;
+  height: 25px;
+  color: white;
+  border-color: rgb(0, 110, 255);
+  background-color: rgb(0, 110, 255);
+}
+
+.delete:hover {
+  background-color: rgb(0, 90, 210);
+}
+.delete:hover i{
+    color: rgb(206, 198, 198);
+}
+.delbtn{
+      width: 70px;
+  height: 25px;
+  color: white;
+  border-color: rgb(0, 110, 255);
+  background-color: rgb(0, 110, 255);
+}
+.delbtn:hover {
+  background-color: rgb(0, 90, 210);
+}
+.delbtn:hover i{
+    color: rgb(206, 198, 198);
+}
+
+
+
+
+
+
+
+
+
+
+
